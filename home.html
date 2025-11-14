@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Início - StreamFlix</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <header class="header" id="header">
+        <div class="header-left">
+            <h1 class="logo">STREAMFLIX</h1>
+            <nav class="nav-menu">
+                <a href="#inicio" class="nav-link active" onclick="scrollToSection('inicio')">Início</a>
+                <a href="#series" class="nav-link" onclick="scrollToSection('series')">Séries</a>
+                <a href="#filmes" class="nav-link" onclick="scrollToSection('filmes')">Filmes</a>
+                <a href="#bombando" class="nav-link" onclick="scrollToSection('bombando')">Bombando</a>
+                <a href="#minha-lista" class="nav-link" onclick="scrollToSection('minha-lista')">Minha Lista</a>
+            </nav>
+        </div>
+        
+        <div class="header-right">
+            <button class="icon-btn" aria-label="Buscar">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <path d="m21 21-4.35-4.35"></path>
+                </svg>
+            </button>
+            <button class="icon-btn" aria-label="Notificações">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+                    <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+                </svg>
+            </button>
+            <div class="profile-dropdown" onclick="toggleProfileMenu()">
+                <div class="profile-avatar-small" id="header-profile">
+                    <span>👤</span>
+                </div>
+                <div class="profile-menu" id="profile-menu">
+                    <a href="index.html" class="menu-item">Trocar Perfil</a>
+                    <a href="manage-profiles.html" class="menu-item">Gerenciar Perfis</a>
+                    <hr>
+                    <a href="index.html" class="menu-item logout">Sair</a>
+                </div>
+            </div>
+        </div>
+        
+        <button class="mobile-menu-btn" id="mobile-menu-btn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <section class="hero-banner" id="inicio">
+        <div class="hero-content">
+            <h2 class="hero-title">A Grande Aventura</h2>
+            <p class="hero-description">
+                Uma jornada épica através de mundos desconhecidos. Acompanhe heróis improváveis 
+                em sua missão para salvar o universo de uma ameaça ancestral.
+            </p>
+            <div class="hero-info">
+                <span class="hero-year">2024</span>
+                <span class="hero-rating">16+</span>
+                <span class="hero-duration">2h 15min</span>
+            </div>
+            <div class="hero-buttons">
+                <button class="btn-play" onclick="goToPlayer()">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M8 5v14l11-7z"/>
+                    </svg>
+                    Assistir
+                </button>
+                <button class="btn-info" onclick="openModal()">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <path d="M12 16v-4"></path>
+                        <path d="M12 8h.01"></path>
+                    </svg>
+                    Mais Informações
+                </button>
+            </div>
+        </div>
+        <div class="hero-fade"></div>
+    </section>
+
+    <main class="content-section">
+        <div class="row" id="bombando">
+            <h3 class="row-title">🔥 Bombando Agora</h3>
+            <div class="carousel-container">
+                <button class="carousel-btn prev" onclick="scrollCarousel('trending', -1)">‹</button>
+                <div class="carousel" id="trending-carousel">
+                </div>
+                <button class="carousel-btn next" onclick="scrollCarousel('trending', 1)">›</button>
+            </div>
+        </div>
+
+        <div class="row" id="series">
+            <h3 class="row-title">📺 Séries Populares</h3>
+            <div class="carousel-container">
+                <button class="carousel-btn prev" onclick="scrollCarousel('series', -1)">‹</button>
+                <div class="carousel" id="series-carousel">
+                </div>
+                <button class="carousel-btn next" onclick="scrollCarousel('series', 1)">›</button>
+            </div>
+        </div>
+
+        <div class="row" id="filmes">
+            <h3 class="row-title">🎬 Filmes em Destaque</h3>
+            <div class="carousel-container">
+                <button class="carousel-btn prev" onclick="scrollCarousel('action', -1)">‹</button>
+                <div class="carousel" id="action-carousel">
+                </div>
+                <button class="carousel-btn next" onclick="scrollCarousel('action', 1)">›</button>
+            </div>
+        </div>
+
+        <div class="row">
+            <h3 class="row-title">📚 Documentários</h3>
+            <div class="carousel-container">
+                <button class="carousel-btn prev" onclick="scrollCarousel('docs', -1)">‹</button>
+                <div class="carousel" id="docs-carousel">
+                </div>
+                <button class="carousel-btn next" onclick="scrollCarousel('docs', 1)">›</button>
+            </div>
+        </div>
+
+        <div class="row" id="minha-lista">
+            <h3 class="row-title">⭐ Minha Lista</h3>
+            <div class="carousel-container">
+                <button class="carousel-btn prev" onclick="scrollCarousel('mylist', -1)">‹</button>
+                <div class="carousel" id="mylist-carousel">
+                </div>
+                <button class="carousel-btn next" onclick="scrollCarousel('mylist', 1)">›</button>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="#faq">Perguntas frequentes</a>
+                <a href="#ajuda">Central de ajuda</a>
+                <a href="#termos">Termos de uso</a>
+                <a href="#privacidade">Privacidade</a>
+                <a href="#cookies">Preferências de cookies</a>
+                <a href="#corporativo">Informações corporativas</a>
+            </div>
+            <div class="footer-social">
+                <a href="https://facebook.com" target="_blank" aria-label="Facebook">f</a>
+                <a href="https://instagram.com" target="_blank" aria-label="Instagram">📷</a>
+                <a href="https://twitter.com" target="_blank" aria-label="Twitter">𝕏</a>
+                <a href="https://youtube.com" target="_blank" aria-label="YouTube">▶</a>
+            </div>
+            <p class="footer-copy">&copy; 2024 StreamFlix Brasil</p>
+        </div>
+    </footer>
+
+    <div class="modal" id="info-modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">×</button>
+            <h2 class="modal-title">A Grande Aventura</h2>
+            <div class="modal-info">
+                <span>2024</span>
+                <span>16+</span>
+                <span>2h 15min</span>
+                <span class="modal-genre">Ação, Aventura, Ficção</span>
+            </div>
+            <p class="modal-description">
+                Uma jornada épica através de mundos desconhecidos. Acompanhe heróis improváveis 
+                em sua missão para salvar o universo de uma ameaça ancestral. Com efeitos visuais 
+                impressionantes e uma história envolvente, este é o filme que você não pode perder.
+            </p>
+            <div class="modal-buttons">
+                <button class="btn-play" onclick="goToPlayer()">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M8 5v14l11-7z"/>
+                    </svg>
+                    Assistir
+                </button>
+                <button class="btn-list" onclick="addToMyList()">+ Minha Lista</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

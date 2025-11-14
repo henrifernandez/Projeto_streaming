@@ -1,0 +1,252 @@
+/* ==================== TABLET ==================== */
+@media (max-width: 1024px) {
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .hero-description {
+        font-size: 1rem;
+    }
+    
+    .card {
+        min-width: 250px;
+        height: 141px;
+    }
+    
+    .row-title {
+        font-size: 1.5rem;
+    }
+    
+    .manage-content {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ==================== MOBILE ==================== */
+@media (max-width: 768px) {
+    /* Header Mobile */
+    .header-left {
+        gap: 1rem;
+    }
+    
+    .logo {
+        font-size: 1.5rem;
+    }
+    
+    .nav-menu {
+        display: none;
+    }
+    
+    .mobile-menu-btn {
+        display: flex;
+    }
+    
+    .header-right {
+        gap: 0.8rem;
+    }
+    
+    .icon-btn {
+        display: none;
+    }
+    
+    /* Hero Banner */
+    .hero-banner {
+        height: 50vh;
+        padding: 0 5%;
+    }
+    
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .hero-description {
+        font-size: 0.9rem;
+        display: -webkit-box;
+        -webkit-line-clamp: 3;
+        line-clamp: 3;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+    }
+    
+    .hero-buttons {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .btn-play,
+    .btn-info {
+        width: 100%;
+        justify-content: center;
+        padding: 0.7rem 1.5rem;
+        font-size: 1rem;
+    }
+    
+    /* Carrosséis */
+    .content-section {
+        padding: 1rem 0;
+        margin-top: -50px;
+    }
+    
+    .row {
+        margin-bottom: 2rem;
+    }
+    
+    .row-title {
+        font-size: 1.3rem;
+        padding-left: 5%;
+    }
+    
+    .carousel {
+        padding: 1rem 5%;
+    }
+    
+    .card {
+        min-width: 180px;
+        height: 101px;
+    }
+    
+    .carousel-btn {
+        display: none;
+    }
+    
+    /* Perfis */
+    .profiles-title {
+        font-size: 2rem;
+    }
+    
+    .profiles-list {
+        gap: 1rem;
+    }
+    
+    .profile-avatar {
+        width: 100px;
+        height: 100px;
+        font-size: 2.5rem;
+    }
+    
+    .profile-name {
+        font-size: 1rem;
+    }
+    
+    /* Gerenciar Perfis */
+    .manage-container {
+        padding: 1.5rem;
+    }
+    
+    .manage-title {
+        font-size: 1.8rem;
+    }
+    
+    .manage-content {
+        grid-template-columns: 1fr;
+    }
+    
+    /* Modal */
+    .modal-content {
+        padding: 1.5rem;
+    }
+    
+    .modal-title {
+        font-size: 1.8rem;
+        padding-right: 2rem;
+    }
+    
+    .modal-description {
+        font-size: 0.95rem;
+    }
+    
+    .modal-buttons {
+        flex-direction: column;
+    }
+    
+    .modal-buttons button {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    /* Footer */
+    .footer-links {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .footer-social a {
+        width: 35px;
+        height: 35px;
+        font-size: 0.8rem;
+    }
+    
+    /* Player */
+    .back-btn {
+        width: 40px;
+        height: 40px;
+        top: 1rem;
+        left: 1rem;
+    }
+    
+    .player-info,
+    .similar-titles {
+        padding: 2rem 5%;
+    }
+    
+    .player-title {
+        font-size: 1.8rem;
+    }
+    
+    .similar-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .video-controls {
+        padding: 0.5rem 1rem;
+    }
+    
+    .controls-left,
+    .controls-right {
+        gap: 0.5rem;
+    }
+    
+    .control-btn {
+        padding: 0.3rem;
+    }
+    
+    .time-display {
+        font-size: 0.75rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-banner {
+        height: 40vh;
+    }
+    
+    .card {
+        min-width: 150px;
+        height: 84px;
+    }
+    
+    .card-content h4 {
+        font-size: 1rem;
+    }
+    
+    .card-content p {
+        font-size: 0.75rem;
+    }
+    
+    .similar-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .profile-manage-actions {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .btn-edit-profile,
+    .btn-delete-profile {
+        width: 100%;
+    }
+    
+    .form-buttons {
+        flex-direction: column;
+    }
+}

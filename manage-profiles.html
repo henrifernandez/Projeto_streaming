@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciar Perfis - StreamFlix</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="manage-profiles-page">
+    <div class="manage-container">
+        <h1 class="manage-title">Gerenciar Perfis</h1>
+        
+        <div class="manage-content">
+            <div class="existing-profiles">
+                <h2>Seus Perfis</h2>
+                <ul class="profiles-manage-list" id="profiles-manage-list">
+                </ul>
+            </div>
+            
+            <div class="add-profile-section">
+                <h2>Adicionar Novo Perfil</h2>
+                <form class="profile-form" id="profile-form">
+                    <div class="form-group">
+                        <label for="profile-name">Nome do Perfil:</label>
+                        <input type="text" id="profile-name" placeholder="Digite o nome" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="profile-color">Cor do Avatar:</label>
+                        <select id="profile-color">
+                            <option value="#e50914">Vermelho</option>
+                            <option value="#0071eb">Azul</option>
+                            <option value="#00a86b">Verde</option>
+                            <option value="#7b2cbf">Roxo</option>
+                            <option value="#ff6b35">Laranja</option>
+                            <option value="#ffd700">Amarelo</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="profile-icon">Ícone (emoji ou letra):</label>
+                        <input type="text" id="profile-icon" placeholder="Ex: 👤 ou J" maxlength="2" value="👤">
+                    </div>
+                    
+                    <button type="submit" class="btn-add-profile">Criar Perfil</button>
+                </form>
+            </div>
+        </div>
+        
+        <button class="btn-back-profiles" onclick="goBackToProfiles()">Voltar</button>
+    </div>
+    
+    <div class="modal" id="edit-modal">
+        <div class="modal-content modal-edit">
+            <button class="modal-close" onclick="closeEditModal()">×</button>
+            <h2>Editar Perfil</h2>
+            
+            <form class="profile-form" id="edit-form">
+                <div class="form-group">
+                    <label for="edit-profile-name">Nome:</label>
+                    <input type="text" id="edit-profile-name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="edit-profile-color">Cor:</label>
+                    <select id="edit-profile-color">
+                        <option value="#e50914">Vermelho</option>
+                        <option value="#0071eb">Azul</option>
+                        <option value="#00a86b">Verde</option>
+                        <option value="#7b2cbf">Roxo</option>
+                        <option value="#ff6b35">Laranja</option>
+                        <option value="#ffd700">Amarelo</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="edit-profile-icon">Ícone:</label>
+                    <input type="text" id="edit-profile-icon" maxlength="2">
+                </div>
+                
+                <div class="form-buttons">
+                    <button type="submit" class="btn-save">Salvar</button>
+                    <button type="button" class="btn-delete" onclick="deleteProfile()">Deletar</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    
+    <script src="js/script.js"></script>
+</body>
+</html>
